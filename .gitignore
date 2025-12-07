@@ -1,0 +1,20 @@
+# Django-specific files
+*.log
+*.pot
+*.pyc
+__pycache__
+local_settings.py
+db.sqlite3
+
+# Media and Static files
+/media
+/static
+
+# Virtual Environment
+venv/
+.venv/
+
+# OS/Editor generated files
+.DS_Store
+.vscode
+*.swp
